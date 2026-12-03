@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final C - GTA V</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>GTA V - Final C</h1>
+        <p>Entenda o final C e suas consequências no jogo.</p>
+    </header>
+
+    <main>
+
+        <div class="card">
+            <img src="foto.jpg" alt="GTA V">
+
+            <div class="content">
+                <h2>Final C: A Terceira Opção</h2>
+
+                <p>
+                    Conheça o final C de GTA V e descubra o que acontece
+                    com Franklin, Michael e Trevor.
+                </p>
+
+                <div class="buttons">
+                    <button onclick="mostrarFinal()" class="btn">
+                        Ver o Final C
+                    </button>
+
+                    <button onclick="mostrarConsequencias()" class="btn btn2">
+                        As consequências
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <section id="final" class="secao">
+            <h2>Como é o Final C?</h2>
+
+            <p>
+                No final C, Franklin decide não matar Michael nem Trevor.
+                Em vez disso, ele escolhe enfrentar os inimigos junto
+                com seus amigos. Assim, os três trabalham juntos para
+                acabar com as ameaças que estão perseguindo eles.
+            </p>
+
+            <div class="cards">
+
+                <div class="foto-card">
+                    <img src="franklin.jpg" alt="Franklin">
+                    <h3>Franklin</h3>
+                    <p>Decide salvar seus amigos e enfrentar os inimigos.</p>
+                </div>
+
+                <div class="foto-card">
+                    <img src="michael.jpg" alt="Michael">
+                    <h3>Michael</h3>
+                    <p>Ajuda Franklin e Trevor na missão final.</p>
+                </div>
+
+                <div class="foto-card">
+                    <img src="trevor.jpg" alt="Trevor">
+                    <h3>Trevor</h3>
+                    <p>Volta a trabalhar com seus antigos parceiros.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="consequencias" class="secao">
+
+            <h2>As consequências do Final C</h2>
+
+            <p>
+                Depois da missão final, os três protagonistas continuam
+                vivos. Eles conseguem derrotar seus principais inimigos
+                e ficam livres de várias ameaças.
+            </p>
+
+            <div class="cards">
+
+                <div class="foto-card">
+                    <img src="trio.jpg" alt="Os três protagonistas">
+                    <h3>Os três sobrevivem</h3>
+                    <p>Franklin, Michael e Trevor continuam vivos.</p>
+                </div>
+
+                <div class="foto-card">
+                    <img src="inimigos.jpg" alt="Inimigos do jogo">
+                    <h3>Inimigos derrotados</h3>
+                    <p>
+                        Os três acabam com Steve Haines,
+                        Wei Cheng, Stretch e Devin Weston.
+                    </p>
+                </div>
+
+                <div class="foto-card">
+                    <img src="amigos.jpg" alt="Amigos juntos">
+                    <h3>Amizade continua</h3>
+                    <p>
+                        Os protagonistas conseguem resolver
+                        seus problemas e continuar juntos.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+    </footer>
+
+    <script>
+        function mostrarFinal() {
+            document.getElementById("final").style.display = "block";
+
+            document.getElementById("consequencias").style.display = "none";
+
+            document.getElementById("final").scrollIntoView({
+                behavior: "smooth"
+            });
+        }
+
+        function mostrarConsequencias() {
+            document.getElementById("consequencias").style.display = "block";
+
+            document.getElementById("final").style.display = "none";
+
+            document.getElementById("consequencias").scrollIntoView({
+                behavior: "smooth"
+            });
+        }
+    </script>
+
+</body>
+</html>
